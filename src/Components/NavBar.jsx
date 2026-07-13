@@ -14,7 +14,7 @@ const NavBar = () => {
                       <div className="navbar-nav">
                           <Link className="nav-link" to="/">Home</Link>
                           <Link className="nav-link" to="/add-donor">Add Blood Donor</Link>
-                          {/* <Link className="nav-link" to="/view-donors">View Blood Donors</Link> */}
+                          <Link className="nav-link" to="/view-donors">View Blood Donors</Link>
                       </div>
                   </div>
               </div>

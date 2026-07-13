@@ -6,7 +6,7 @@ import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Home from './Components/Home'
 import AddBloodDonor from './Components/AddBloodDonor'
-// import ViewDonors from './Components/ViewDonors'
+import ViewDonor from './Components/ViewDonor'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,7 +17,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/add-donor" element={<AddBloodDonor />} />
-          {/* <Route path="/view-donors" element={<ViewDonors />} /> */}
+          <Route path="/view-donors" element={<ViewDonor />} />
         </Routes>
       </BrowserRouter>
     </>
